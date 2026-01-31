@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pandy Electronics | Govt & Private Tender Experts</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background-color: #f9f9f9;
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+    }
+    .hero {
+      background: linear-gradient(to right, #0d6efd, #0a58ca);
+      color: white;
+      padding: 100px 0;
+      text-align: center;
+      animation: fadeInDown 1s ease-out;
+    }
+    @keyframes fadeInDown {
+      0% { opacity: 0; transform: translateY(-20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .btn-primary {
+      background-color: #0a58ca;
+      border: none;
+      transition: transform 0.3s;
+    }
+    .btn-primary:hover {
+      transform: scale(1.05);
+    }
+    .services, .why-us, .private-tender, .resume-upload {
+      padding: 60px 0;
+    }
+    .resume-upload {
+      background-color: #eef3f9;
+    }
+    .why-us {
+      background-color: #ffffff;
+    }
+    .private-tender {
+      background-color: #f1f8ff;
+    }
+    footer {
+      background-color: #0a58ca;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+    .portfolio {
+      background-color: #ffffff;
+      padding: 60px 0;
+    }
+    .whatsapp-float {
+      position: fixed;
+      width: 60px;
+      height: 60px;
+      bottom: 20px;
+      right: 20px;
+      background-color: #25D366;
+      color: #FFF;
+      border-radius: 50px;
+      text-align: center;
+      font-size: 30px;
+      box-shadow: 2px 2px 3px #999;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.3s;
+    }
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1 class="display-4">Welcome to Pandy Electronics</h1>
+      <p class="lead">Experts in Government & Private Electrical Tenders</p>
+      <a href="#contact" class="btn btn-light btn-lg mt-3">Contact Us</a>
+    </div>
+  </section>
+
+  <!-- Why Choose Us Section -->
+  <section class="why-us text-center">
+    <div class="container">
+      <h2 class="mb-4">Why Choose Pandy Electronics?</h2>
+      <div class="row">
+        <div class="col-md-4">
+          <h5>✅ Govt Registered</h5>
+          <p>Certified to handle public sector electrical tenders.</p>
+        </div>
+        <div class="col-md-4">
+          <h5>✅ Starting in August 2025</h5>
+          <p>New company with fresh energy and commitment to quality work.</p>
+        </div>
+        <div class="col-md-4">
+          <h5>✅ Skilled Team</h5>
+          <p>Licensed electricians and technical experts on call.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services text-center">
+    <div class="container">
+      <h2 class="mb-5">Our Core Services</h2>
+      <div class="row">
+        <div class="col-md-4">
+          <h4>Govt Tenders</h4>
+          <p>Handling and executing government contracts with compliance and quality.</p>
+        </div>
+        <div class="col-md-4">
+          <h4>Electrical Installations</h4>
+          <p>Wiring, fitting, and setup for commercial and public sector infrastructures.</p>
+        </div>
+        <div class="col-md-4">
+          <h4>Maintenance Services</h4>
+          <p>On-call & annual electrical maintenance contracts for smooth operation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Private Tenders Section -->
+  <section class="private-tender text-center">
+    <div class="container">
+      <h2 class="mb-4">We Also Handle Private Tenders</h2>
+      <p class="lead">We serve private contractors, builders, factories, and institutions for full electrical work.</p>
+      <a href="#contact" class="btn btn-primary mt-3">Submit Your Requirement</a>
+    </div>
+  </section>
+
+  <!-- Resume Upload Section -->
+  <section class="resume-upload" id="apply">
+    <div class="container">
+      <h2 class="text-center mb-4">Apply for Job / Upload Resume</h2>
+      <form action="https://formsubmit.co/krishcodes12@gmail.com" method="POST" enctype="multipart/form-data" class="row g-3 justify-content-center">
+        <div class="col-md-6">
+          <input type="text" name="name" class="form-control" placeholder="Full Name" required>
+        </div>
+        <div class="col-md-6">
+          <input type="email" name="email" class="form-control" placeholder="Email Address" required>
+        </div>
+        <div class="col-md-6">
+          <input type="file" name="attachment" accept=".pdf,.doc,.docx" class="form-control" required>
+        </div>
+        <div class="col-12 text-center">
+          <button type="submit" class="btn btn-primary">Upload Resume</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section class="portfolio text-center">
+    <div class="container">
+      <h2 class="mb-4">Past Projects</h2>
+      <div class="row">
+        <div class="col-md-4">
+          <h5>Public School Wiring</h5>
+          <p>Complete electrical fitting and wiring for a government school.</p>
+        </div>
+        <div class="col-md-4">
+          <h5>Factory Panel Setup</h5>
+          <p>Installed industrial-grade electrical panels and ensured power optimization.</p>
+        </div>
+        <div class="col-md-4">
+          <h5>Office Lighting System</h5>
+          <p>Designed and deployed an efficient lighting system for a corporate office.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact CTA -->
+  <section class="text-center py-5 bg-white" id="contact">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <p>Need electrical work or want to apply for a tender? We are ready to assist.</p>
+      <a href="mailto:krishcodes12@gmail.com" class="btn btn-primary">Email Us</a>
+    </div>
+  </section>
+
+  <!-- WhatsApp Floating Icon -->
+  <a href="https://wa.me/919319967621" class="whatsapp-float" target="_blank" title="Chat on WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="white" class="bi bi-whatsapp" viewBox="0 0 16 16">
+      <path d="M13.601 2.326A7.924 7.924 0 008.002.031c-4.383 0-7.963 3.583-7.963 7.977 0 1.408.373 2.788 1.081 3.996L.056 15.684l4.759-1.25a7.925 7.925 0 003.187.679h.001c4.382 0 7.963-3.584 7.963-7.976a7.922 7.922 0 00-2.365-5.811zM8.002 14.3a6.3 6.3 0 01-3.18-.872l-.228-.134-2.827.742.755-2.752-.148-.24a6.314 6.314 0 01-.978-3.365c0-3.486 2.839-6.324 6.325-6.324 1.69 0 3.277.658 4.466 1.852a6.288 6.288 0 011.856 4.466c-.001 3.487-2.84 6.325-6.325 6.325z"/>
+      <path d="M11.607 9.442c-.201-.1-1.185-.583-1.37-.65-.185-.066-.32-.1-.454.1s-.52.649-.638.783c-.118.134-.235.15-.436.05-.2-.1-.843-.311-1.605-.992-.593-.53-.993-1.184-1.11-1.384-.118-.2-.012-.308.088-.408.09-.09.2-.235.3-.353.1-.118.132-.2.2-.335.067-.134.034-.25-.016-.35-.05-.1-.454-1.1-.623-1.504-.165-.397-.334-.344-.454-.35-.117-.007-.25-.008-.383-.008a.74.74 0 00-.536.25c-.185.2-.703.686-.703 1.67 0 .985.72 1.938.82 2.072.1.134 1.415 2.232 3.434 3.133.48.207.854.33 1.145.422.48.153.917.132 1.263.08.385-.058 1.185-.484 1.353-.952.167-.468.167-.869.117-.952-.05-.084-.184-.134-.385-.234z"/>
+    </svg>
+  </a>
+
+  <!-- Footer -->
+    <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p class="mb-1">© 2025 Pandy Electronics. All rights reserved.</p>
+      <p class="mb-0">
+        📞 <a href="tel:+919319967621" class="text-white text-decoration-underline">+91 93199 67621</a> |
+        📧 <a href="mailto:krishcodes12@gmail.com" class="text-white text-decoration-underline">krishcodes12@gmail.com</a> |
+        📍 Delhi, India
+      </p>
+      <p class="mt-2">
+        Follow us on 
+        <a href="https://instagram.com" class="text-white text-decoration-underline" target="_blank">Instagram</a> |
+        <a href="#contact" class="text-white text-decoration-underline">Contact Page</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
